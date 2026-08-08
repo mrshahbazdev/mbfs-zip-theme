@@ -9,6 +9,7 @@ $contact_page  = get_page_by_path( 'contact-us' );
 $contact_link  = $contact_page ? get_permalink( $contact_page ) : home_url( '/contact-us/' );
 $shop_page     = get_page_by_path( 'shop' );
 $shop_link     = $shop_page ? get_permalink( $shop_page ) : home_url( '/shop/' );
+$services_link = '#services';
 
 $hero_bg       = get_template_directory_uri() . '/assets/images/hero-bg.jpg';
 $services_bg   = get_template_directory_uri() . '/assets/images/services-bg.jpg';
@@ -63,7 +64,7 @@ if ( ! $testimonials ) {
 				<p>Discover Destiny Readings, Feng Shui Consultations &amp; Auspicious Products for a Balanced, Prosperous Life.</p>
 			</div>
 			<div class="home-hero-cta">
-				<a href="<?php echo esc_url( $shop_link ); ?>" class="btn btn-orange animate zoom-in delay-2 is-visible">Explore Shop</a>
+				<a href="<?php echo esc_url( $services_link ); ?>" class="btn btn-orange animate zoom-in delay-2 is-visible">Explore Services</a>
 			</div>
 		</div>
 	</section>
@@ -85,7 +86,7 @@ if ( ! $testimonials ) {
 	</section>
 
 	<!-- Services -->
-	<section class="home-section bg-light">
+	<section id="services" class="home-section bg-light">
 		<div class="container">
 			<div class="services-intro">
 				<div class="animate fade-up">
