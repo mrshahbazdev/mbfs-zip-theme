@@ -5,7 +5,7 @@
 
 get_header();
 
-$contact_gif = get_theme_file_uri( '/assets/images/2015/04/5657730e65a7d160085239.gif' );
+$contact_gif = get_theme_file_uri( '/assets/images/2015/04/56576515ea5cb144226791.gif' );
 $contact_img = get_theme_file_uri( '/assets/images/master-pat-chee-new.jpg' );
 ?>
 <main id="main">

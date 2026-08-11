@@ -11,7 +11,7 @@
 <header class="site-header">
 	<div class="container header-inner">
 		<a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
-			<span class="brand-icon">☯</span>
+			<img class="brand-logo" src="<?php echo esc_url( get_theme_file_uri( '/assets/images/2015/04/56576515ea5cb144226791.gif' ) ); ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>" width="40" height="40" />
 			<span class="brand-text"><?php bloginfo( 'name' ); ?><?php if ( get_bloginfo( 'description' ) ) : ?><small><?php bloginfo( 'description' ); ?></small><?php endif; ?></span>
 		</a>
 		<button class="nav-toggle" aria-expanded="false" aria-label="<?php esc_attr_e( 'Open menu', 'mbfs-zip' ); ?>">☰</button>
