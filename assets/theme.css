@@ -217,10 +217,10 @@ a:hover { color: var(--gold-500); text-decoration: underline; }
 /* About Us page */
 .about-page { padding: 2.5rem; }
 .about-page .my-best-feng-shui-postcontent { display: grid; grid-template-columns: 1fr; gap: 1.25rem; max-width: 860px; margin: 0 auto; }
-.about-page .my-best-feng-shui-postcontent > p:first-of-type { justify-self: center; max-width: 160px; margin: 0; }
+.about-page .my-best-feng-shui-postcontent > p:first-of-type { justify-self: center; max-width: 600px; margin: 0; text-align: center; }
 .about-page .my-best-feng-shui-postcontent > p:first-of-type a { display: inline-block; }
-.about-page .my-best-feng-shui-postcontent > p:first-of-type img { border-radius: 50%; box-shadow: var(--shadow); transition: transform .3s; }
-.about-page .my-best-feng-shui-postcontent > p:first-of-type img:hover { transform: scale(1.05); }
+.about-page .my-best-feng-shui-postcontent > p:first-of-type img { border-radius: var(--radius); box-shadow: var(--shadow); transition: transform .3s; }
+.about-page .my-best-feng-shui-postcontent > p:first-of-type img:hover { transform: scale(1.03); }
 .about-page .my-best-feng-shui-postcontent > h3 { color: var(--red-900); font-size: 1.5rem; font-family: var(--font-display); margin: 1rem 0 0; text-align: center; }
 .about-page .my-best-feng-shui-postcontent > p { line-height: 1.85; margin: 0; }
 .about-page .my-best-feng-shui-postcontent > p:has(> img) { text-align: center; padding: 1rem; background: var(--cream-50); border-radius: var(--radius); }
@@ -228,6 +228,12 @@ a:hover { color: var(--gold-500); text-decoration: underline; }
 .about-page .my-best-feng-shui-postcontent img { max-width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); transition: transform .3s; }
 .about-page .my-best-feng-shui-postcontent img:hover { transform: scale(1.03); }
 .about-page .my-best-feng-shui-postcontent strong { color: var(--red-900); }
+.about-hero-card { text-align: center; padding: 1.5rem; background: var(--cream-50); border-radius: var(--radius); box-shadow: var(--shadow); max-width: 600px; margin: 0 auto; }
+.about-hero-card > a:first-child { display: block; }
+.about-hero-img { max-width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); transition: transform .3s; }
+.about-hero-card > a:first-child:hover .about-hero-img { transform: scale(1.03); }
+.about-hero-btn { display: inline-block; margin-top: 1rem; padding: .75rem 1.75rem; background: var(--brand-orange); color: #fff; text-decoration: none; border-radius: 9999px; font-weight: 700; text-transform: uppercase; transition: background .3s, transform .3s; }
+.about-hero-btn:hover { background: var(--red-900); transform: translateY(-2px); color: #fff; }
 
 /* Single blog post */
 .single .main-content { max-width: 860px; margin: 0 auto; }
