@@ -13,7 +13,7 @@ $services_link = '#services';
 
 $hero_bg       = get_template_directory_uri() . '/assets/images/hero-bg.jpg';
 $services_bg   = get_template_directory_uri() . '/assets/images/services-bg.jpg';
-$about_image   = get_template_directory_uri() . '/assets/images/master-chee.jpg';
+$about_image   = get_template_directory_uri() . '/assets/images/master-pat-chee-new.jpg';
 $store_image   = get_template_directory_uri() . '/assets/images/store.jpg';
 $testimonial_bg = get_template_directory_uri() . '/assets/images/testimonial-bg.jpg';
 

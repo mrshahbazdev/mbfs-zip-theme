@@ -4,6 +4,9 @@
  */
 
 get_header();
+
+$contact_gif = get_theme_file_uri( '/assets/images/2015/04/5657730e65a7d160085239.gif' );
+$contact_img = get_theme_file_uri( '/assets/images/master-pat-chee-new.jpg' );
 ?>
 <main id="main">
 	<section class="page-header">
@@ -22,24 +25,37 @@ get_header();
 			?>
 		</div>
 	</section>
-	<div class="container content-wrap">
-		<?php while ( have_posts() ) : the_post(); ?>
-		<article id="post-<?php the_ID(); ?>" <?php post_class( 'main-content contact-page' ); ?>>
-			<div class="entry-content">
-				<?php
-				the_content();
 
-				wp_link_pages(
-					array(
-						'before' => '<div class="page-links">',
-						'after'  => '</div>',
-					)
-				);
-				?>
+	<section class="home-section contact-section">
+		<div class="container">
+			<div class="contact-hero animate fade-up">
+				<img src="<?php echo esc_url( $contact_gif ); ?>" alt="Contact us" width="143" height="143" />
+				<h2>Contact Master Pat Chee for Destiny Reading, Feng Shui Consultation &amp; Feng Shui Products</h2>
 			</div>
-		</article>
-		<?php endwhile; ?>
-	</div>
+
+			<div class="contact-grid animate fade-up delay-1">
+				<div class="contact-info">
+					<a href="tel:718-614-7756" class="contact-card animate zoom-in delay-1">
+						<span class="contact-icon">📞</span>
+						<span class="contact-label">Call Now</span>
+						<strong class="contact-number">718-614-7756</strong>
+					</a>
+					<a href="tel:201-332-3688" class="contact-card animate zoom-in delay-2">
+						<span class="contact-icon">📞</span>
+						<span class="contact-label">Call Now</span>
+						<strong class="contact-number">201-332-3688</strong>
+					</a>
+					<div class="contact-card cta animate zoom-in delay-3">
+						<p>Unlock harmony, success, and well-being in your life today!</p>
+					</div>
+				</div>
+				<div class="contact-image animate fade-right delay-2">
+					<img src="<?php echo esc_url( $contact_img ); ?>" alt="Feng Shui Master Pat Chee" loading="lazy" />
+				</div>
+			</div>
+
+		</div>
+	</section>
 </main>
 <?php
 get_footer();
