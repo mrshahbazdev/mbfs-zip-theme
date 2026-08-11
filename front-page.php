@@ -14,7 +14,7 @@ $services_link = '#services';
 $hero_bg       = get_template_directory_uri() . '/assets/images/hero-bg.jpg';
 $services_bg   = get_template_directory_uri() . '/assets/images/services-bg.jpg';
 $about_image   = get_template_directory_uri() . '/assets/images/master-pat-chee-new.jpg';
-$store_image   = get_template_directory_uri() . '/assets/images/store.jpg';
+$store_image   = get_template_directory_uri() . '/assets/images/good-fortune-gifts.jpg';
 $testimonial_bg = get_template_directory_uri() . '/assets/images/testimonial-bg.jpg';
 
 $news_slugs = array( 'what-is-fengshui', 'record-of-karma-retribution-1', 'what-is-bazi' );
