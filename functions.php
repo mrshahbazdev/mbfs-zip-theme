@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'MBFS_ZIP_VERSION' ) ) {
-	define( 'MBFS_ZIP_VERSION', '1.4.2' );
+	define( 'MBFS_ZIP_VERSION', '1.4.3' );
 }
 
 add_action( 'after_setup_theme', 'mbfs_zip_setup' );
@@ -50,6 +50,17 @@ function mbfs_zip_scripts() {
 	wp_enqueue_script( 'gsap', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js', array(), '3.12.2', true );
 	wp_enqueue_script( 'gsap-scrolltrigger', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js', array( 'gsap' ), '3.12.2', true );
 	wp_enqueue_script( 'mbfs-zip-theme', get_template_directory_uri() . '/assets/theme.js', array( 'gsap', 'gsap-scrolltrigger' ), MBFS_ZIP_VERSION, true );
+
+	// Force About Us hero card/button styles even when combined CSS is cached.
+	wp_add_inline_style(
+		'mbfs-zip-theme',
+		'.about-hero-card{text-align:center;padding:1.5rem;background:#fffdf5;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08);max-width:600px;margin:0 auto}' .
+		'.about-hero-card>a:first-child{display:block}' .
+		'.about-hero-img{max-width:100%;height:auto;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.1);transition:transform .3s}' .
+		'.about-hero-card>a:first-child:hover .about-hero-img{transform:scale(1.03)}' .
+		'.about-hero-btn{display:inline-block;margin-top:1rem;padding:.75rem 1.75rem;background:#f26522;color:#fff!important;text-decoration:none!important;border-radius:9999px;font-weight:700;text-transform:uppercase;transition:background .3s,transform .3s}' .
+		'.about-hero-btn:hover{background:#c41e3a;transform:translateY(-2px)}'
+	);
 }
 
 add_action( 'after_setup_theme', 'mbfs_zip_wc_tweaks', 20 );
