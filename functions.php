@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'MBFS_ZIP_VERSION' ) ) {
-	define( 'MBFS_ZIP_VERSION', '1.4.4' );
+	define( 'MBFS_ZIP_VERSION', '1.4.5' );
 }
 
 add_action( 'after_setup_theme', 'mbfs_zip_setup' );
@@ -438,3 +438,19 @@ class MBFS_ZIP_Product_Cat_Count_Walker extends Walker_Nav_Menu {
 		$output .= "</li>\n";
 	}
 }
+
+/**
+ * Replace the old 615 card image with the new Master Pat Chee photo on the
+ * Feng Shui Master Pat Chee page (slug 615-2 / post ID 615).
+ */
+add_filter( 'the_content', function( $content ) {
+	if ( ! is_singular() || get_the_ID() !== 615 ) {
+		return $content;
+	}
+	return preg_replace(
+		'/<img[^>]*?Untitled-16-Recovereda[^>]*?>/',
+		'<img alt="Feng Shui Master Pat Chee" class="alignnone wp-image-11508" decoding="async" fetchpriority="high" height="524" loading="lazy" src="/wp-content/themes/mbfs-zip-theme/assets/images/master-pat-chee-615.jpg" style="max-height:280px;width:auto;height:auto;" width="400">',
+		$content,
+		1
+	);
+}, 20 );
