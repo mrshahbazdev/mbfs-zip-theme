@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'MBFS_ZIP_VERSION' ) ) {
-	define( 'MBFS_ZIP_VERSION', '1.4.6' );
+	define( 'MBFS_ZIP_VERSION', '1.4.7' );
 }
 
 add_action( 'after_setup_theme', 'mbfs_zip_setup' );
