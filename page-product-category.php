@@ -30,6 +30,10 @@ $term_name  = $term && ! is_wp_error( $term ) ? $term->name : get_the_title();
 	<div class="container content-wrap">
 		<div class="main-content product-category-page">
 			<?php
+			while ( have_posts() ) :
+				the_post();
+				the_content();
+			endwhile;
 			if ( $term && ! is_wp_error( $term ) ) {
 				echo do_shortcode( '[products category="' . esc_attr( $cat_slug ) . '" limit="999" columns="4" paginate="true"]' );
 			} else {

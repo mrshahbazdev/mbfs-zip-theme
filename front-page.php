@@ -51,6 +51,18 @@ if ( ! $testimonials ) {
 		array( 'quote' => 'Dear Patricia I couldn’t have gotten this far without you and your guidance and prayers...', 'author' => 'Cindy Dario' ),
 	);
 }
+
+<?php
+$front_page_id     = get_the_ID();
+$elementor_built   = ! empty( get_post_meta( $front_page_id, '_elementor_data', true ) );
+$elementor_preview = isset( $_GET['elementor-preview'] );
+
+if ( $elementor_preview || $elementor_built ) {
+	while ( have_posts() ) :
+		the_post();
+		the_content();
+	endwhile;
+} else {
 ?>
 
 <main id="main" class="site-main">
@@ -220,4 +232,5 @@ if ( ! $testimonials ) {
 </main>
 
 <?php
+}
 get_footer();
