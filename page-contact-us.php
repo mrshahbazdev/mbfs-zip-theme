@@ -26,6 +26,15 @@ $contact_img = get_theme_file_uri( '/assets/images/master-pat-chee-new.jpg' );
 		</div>
 	</section>
 
+	<?php
+	$elementor_built = ! empty( get_post_meta( get_the_ID(), '_elementor_data', true ) );
+	if ( $elementor_built ) {
+		while ( have_posts() ) :
+			the_post();
+			the_content();
+		endwhile;
+	} else {
+	?>
 	<section class="home-section contact-section">
 		<div class="container">
 			<div class="contact-hero animate fade-up">
@@ -56,6 +65,7 @@ $contact_img = get_theme_file_uri( '/assets/images/master-pat-chee-new.jpg' );
 
 		</div>
 	</section>
+	<?php } ?>
 </main>
 <?php
 get_footer();

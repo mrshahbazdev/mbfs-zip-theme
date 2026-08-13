@@ -52,7 +52,6 @@ if ( ! $testimonials ) {
 	);
 }
 
-<?php
 $front_page_id     = get_the_ID();
 $elementor_built   = ! empty( get_post_meta( $front_page_id, '_elementor_data', true ) );
 $elementor_preview = isset( $_GET['elementor-preview'] );

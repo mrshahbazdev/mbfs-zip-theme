@@ -13,7 +13,9 @@ $fallback_post = get_posts(
     )
 );
 
-if ( ! empty( $fallback_post ) ) {
+$elementor_built = ! empty( get_post_meta( get_the_ID(), '_elementor_data', true ) );
+
+if ( ! $elementor_built && ! empty( $fallback_post ) ) {
     $post = $fallback_post[0];
     setup_postdata( $post );
 }
